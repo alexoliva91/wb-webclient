@@ -1,7 +1,6 @@
 (function () {
   'use strict';
-
-  // BB10 browser compatibility: avoid ES6 features.
+  
   var d = document;
 
   // Elements
@@ -23,7 +22,6 @@
   var inpApiKey = el('inpApiKey');
   var chkRemember = el('chkRemember');
   var modalStatus = el('modalStatus');
-  // QR elements removed (session initialization handled server-side)
 
   // State
   var state = {
@@ -116,7 +114,6 @@
   }
   function sendMessageApi(to, message, cb) { http('POST', '/session/' + encodeURIComponent(state.sessionId) + '/send-message', { to: to, message: message }, cb); }
   function markRead(chatId, cb) { http('POST', '/session/' + encodeURIComponent(state.sessionId) + '/chat/' + encodeURIComponent(chatId) + '/mark-read', {}, cb); }
-  // Removed startSession/status/qr logic; server expected to manage session readiness
 
   // Rendering
   function clearChildren(node) { while (node.firstChild) node.removeChild(node.firstChild); }
