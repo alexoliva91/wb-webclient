@@ -5,10 +5,8 @@ Lightweight, dependency‑free (except dynamic Socket.IO loader) web client for 
 ## Features
 
 * Persist connection settings (Server URL, Session ID, X-API-Key) in `localStorage`.
-* Modal to configure / start / join session and display QR code until authenticated.
-* Chats & Contacts tabs with BB10 style dark UI.
 * Chat view with incoming/outgoing bubbles and basic quoting support.
-* Real-time updates through Socket.IO events (`qr`, `ready`, `message`, `loading_screen`, etc.).
+* Real-time updates through Socket.IO events (`message`).
 * Reconnection notice when server returns `503` with reconnecting state.
 
 ## Browser Compatibility Notes
