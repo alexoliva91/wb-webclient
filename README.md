@@ -1,6 +1,6 @@
 # WhatsBerry HTML Client (BlackBerry 10 Friendly)
 
-Lightweight, dependency‑free (except dynamic Socket.IO loader) web client for the WhatsBerry relay server. Designed to run in the legacy BlackBerry 10 browser, so it only uses ES5 JavaScript, `XMLHttpRequest`, and simple DOM APIs.
+Lightweight, dependency‑free (except dynamic Socket.IO loader) web client for the [WhatsBerry](https://github.com/danzkigg/whatsberry-public) relay server. Designed to run in the legacy BlackBerry 10 browser, so it only uses ES5 JavaScript, `XMLHttpRequest`, and simple DOM APIs.
 
 ## Features
 
