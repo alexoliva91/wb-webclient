@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>WhatsBerry Web</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <header id="topBar">
+      <div class="app-title">WhatsBerry</div>
+      <div class="spacer"></div>
+      <button id="btnConnection" class="icon-btn" title="Connection & Settings">⚙️</button>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main">
+      <!-- List View (Chats or Contacts) -->
+      <section id="listView" class="view">
+        <div id="listHeader" class="list-header">
+          <input id="searchBox" type="search" placeholder="Search..." />
+        </div>
+        <ul id="itemsList" class="list"></ul>
+        <div id="listStatus" class="status"></div>
+      </section>
+
+      <!-- Chat View -->
+      <section id="chatView" class="view hidden">
+        <div id="chatHeader" class="chat-header">
+          <button id="btnBack" class="icon-btn" title="Back">◀</button>
+          <div id="chatTitle" class="chat-title">Chat</div>
+          <div class="spacer"></div>
+          <div id="chatSubTitle" class="chat-subtitle"></div>
+        </div>
+        <div id="messages" class="messages"></div>
+        <div id="composer" class="composer">
+          <input id="messageInput" type="text" placeholder="Enter a message" />
+          <button id="sendBtn" class="primary">Send</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav id="bottomBar">
+      <button id="tabChats" class="tab-btn active">Chats</button>
+      <button id="tabContacts" class="tab-btn">Contacts</button>
+    </nav>
+
+    <!-- Connection Modal -->
+    <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+      <div class="modal">
+        <div class="modal-header">
+          <div>Connection</div>
+          <button id="modalClose" class="icon-btn">✕</button>
+        </div>
+        <div class="modal-body">
+          <label>Server URL
+            <input id="inpServerUrl" type="text" placeholder="http://server:3000" />
+          </label>
+          <label>Session ID
+            <input id="inpSessionId" type="text" placeholder="abc123..." />
+          </label>
+          <label>X-API-Key
+            <input id="inpApiKey" type="text" placeholder="your-api-key" />
+          </label>
+          <label class="row">
+            <input id="chkRemember" type="checkbox" />
+            <span>Remember on this device</span>
+          </label>
+          <div class="row gap">
+            <button id="btnConnect" class="primary">Connect</button>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div id="modalStatus" class="status"></div>
+          <div class="spacer"></div>
+          <!-- Save button removed; settings auto-saved on Connect when Remember is checked -->
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
